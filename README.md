@@ -2,9 +2,9 @@
 
 Step-by-step guides with pictures for **LigaPass**, the Android app for running basketball leagues.
 
-Every guide uses the app's built-in **demo**: a made-up league you can open on your phone without an account, as any of its people. It has the newest features too, from sponsors and the league's books to the camera phone, where one phone plays both, scoring by team on the stream phone, and signature designs. In the pictures, a **yellow ring** marks what to tap next.
+Every guide uses the app's built-in **demo**: a made-up league you can open on your phone without an account, as any of its people. It has the newest features too, from sponsors and the league's books to the camera phone, where one phone plays both, scoring by team on the stream phone, signature designs, and brackets. In the pictures, a **yellow ring** marks what to tap next.
 
-The pictures were drawn from **LigaPass 1.0.0 (23)**, those of *Your own scoreboard: signature designs* from **1.0.0 (24)**, and those of *Stream and score on one phone* from **1.0.0 (25)**.
+The pictures were drawn from **LigaPass 1.0.0 (23)**, those of *Your own scoreboard: signature designs* from **1.0.0 (24)**, and those of *Stream and score on one phone* and *Brackets* from **1.0.0 (27)**.
 
 ## Start here
 
@@ -26,6 +26,7 @@ The pictures were drawn from **LigaPass 1.0.0 (23)**, those of *Your own scorebo
 
 | Guide | What it covers |
 |---|---|
+| [Brackets: East and West, each with its own playoff](brackets/README.md) | **New in 1.0.0 (27).** Split a season's teams into brackets, such as Bracket A and B or East and West, each with its own table in the standings. Each bracket plays its own semifinals and Final, then the bracket champions play for the title, and each bracket's champion is honored on its players' profiles. On every plan. |
 | [Stream and score on one phone](score-by-team/README.md) | **New in 1.0.0 (24); updated for 1.0.0 (25).** One phone on a tripod streams the game and keeps the score with big team buttons: points, fouls, timeouts, the period and, if you want it, the clock, with no players to pick. A wrong tap is fixed by tapping the team, and a clock started by mistake can be taken off the stream. The players' stats are optional: enter them after the game, or hand in the result without them. |
 | [Your own scoreboard: signature designs](signature-design/README.md) | **New in 1.0.0 (24).** Your organization's own look for its streams: the scoreboard's colours, typeface and shape, and your own pictures dragged and resized into place. Only your organization can use it. On a plan with Signature design (Pro). |
 | [Go live with no stream key](go-live-connect/README.md) | **New in 1.0.0 (20).** Connect Facebook or YouTube once, then go live on your Page or channel with one tap: no stream key, no Live Producer. Pages owned by a business portfolio need 1.0.0 (22). Until Facebook and Google finish approving LigaPass, only invited testers can connect. |

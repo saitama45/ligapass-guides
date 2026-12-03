@@ -104,7 +104,7 @@ You don't have to run the clock. The stream shows no clock until you start it.
 
 <img src="images/06a_take_the_clock_off.png" width="640" alt="The clock and the clock-off button ringed">
 
-**Step 9.** Tapping the time opens **Game clock**. Move the time by a minute, ten seconds or a second (or put it back to the period's start) and tap **Set the clock**. Or tap **Take the clock off the stream** (with the phone sideways, scroll down a little to reach it). The clock stops, and the stream shows no clock until you start it again.
+**Step 9.** Tapping the time opens **Game clock**. Move the time by a minute, ten seconds or a second (or put it back to the period's start) and tap **Set the clock**. Or tap **Take the clock off the stream**. The clock stops, and the stream shows no clock until you start it again.
 
 <img src="images/06b_clock_sheet.png" width="280" alt="Game clock: Set the clock and Take the clock off the stream ringed">
 
