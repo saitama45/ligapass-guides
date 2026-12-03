@@ -131,6 +131,8 @@ When the ball goes up, tap the **▶** button on the clock (**Start the clock**)
 
 **Step 14.** If the time is wrong, tap the time itself. **Game clock** opens. Move the time with **-1:00**, **-0:10**, **-0:01**, **+0:01**, **+0:10** or **+1:00**, or tap **Back to 10:00**. Then tap **Set the clock**.
 
+Started the clock by mistake? From 1.0.0 (25), once the clock has run in a quarter, **Game clock** also has **Take the clock off the stream**. The clock stops, and a stream of the game shows no clock until you start it again.
+
 <img src="images/15_set_the_clock.png" width="640" alt="The Game clock sheet, with -0:10 and Set the clock ringed">
 
 When the clock reaches 0:00 it turns red and the console says **Time — end Q1 when play has stopped.** The quarter only ends when you tap **End Q1** ([step 26](#9-end-a-quarter)).
@@ -296,6 +298,7 @@ On an Android phone, and on a league plan that includes it, the scorer can strea
 | The app says **The score is level at …** when you tap **Submit result** | A result needs a winner. Go back to the console and play overtime (**Start OT1**). If the game can't be finished, the commissioner can abandon it. |
 | **End the period before submitting the result.** | Go back to the console and tap **End Q4** (or **End OT1**), then submit. |
 | The clock is wrong | Tap the time on the clock and set it ([step 14](#5-run-the-game-clock)). |
+| The clock was started by mistake and shows on the stream | Tap the time on the clock and **Take the clock off the stream** ([step 14](#5-run-the-game-clock)). It needs 1.0.0 (25). |
 | **Start game** says a team **has N players here: this league needs M to start a game** | The team is short of the league's fewest players. Wait for more to arrive and change the check-in, or ask the commissioner, who can record a forfeit ([Suspensions, bans and fines](../discipline/README.md)). |
 | A player is greyed out with **Cannot play today: Suspended** | The player is serving a suspension and can't play this game. |
 

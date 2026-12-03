@@ -1,10 +1,10 @@
 # Stream and score on one phone
 
-One person, one phone: put the phone on a tripod, stream the game, and keep the score with big team buttons on the same screen. During the game there are no players to pick, only each team's **points**, **fouls** and **timeouts**, the **period** and the **clock**.
+One person, one phone: put the phone on a tripod, stream the game, and keep the score with big team buttons on the same screen. During the game there are no players to pick, only each team's **points**, **fouls** and **timeouts**, the **period** and, if you want it, the **clock**.
 
 The **players' stats are optional**. Enter them after the game, as many or as few as you like, or hand in the result without them. The result counts for the standings either way.
 
-It works in **LigaPass 1.0.0 (24)** and newer, on Android.
+It works in **LigaPass 1.0.0 (24)** and newer, on Android. Fixing a team's score, fouls or timeouts, and taking the clock off the stream, need **1.0.0 (25)**.
 
 In the pictures, a **yellow ring** marks what to tap next.
 
@@ -61,10 +61,10 @@ Every game of the season can still be scored on the console. Without this switch
 
 **Step 4.** Turn the phone sideways. The camera fills the left of the screen with the scoreboard drawn over it. On the right, at the top, is the **team pad**:
 
-- The two teams and their scores.
+- The two teams and their scores. Tap a team's name to fix its numbers.
 - **+1**, **+2** and **+3** for each team.
 - **FOUL** and **T.O.** for each team, with how many so far. Fouls count for the current period.
-- The **clock**, the key that ends or starts a period, and **Undo**.
+- The **clock** (optional), the key that ends or starts a period, and **Undo**.
 
 Below the pad you go live, as with any stream. See [Go live with no stream key](../go-live-connect/README.md) or [Live streaming](../live-stream-demo/README.md).
 
@@ -78,13 +78,39 @@ Below the pad you go live, as with any stream. See [Go live with no stream key](
 
 <img src="images/05_points_fouls_timeouts.png" width="640" alt="The team pad at 9 to 5, with +2, FOUL and T.O. ringed">
 
-Viewers see the score, the period and the clock over the camera, with your league's logo, banner and sponsors:
+Viewers see the score, the period and (once you start it) the clock over the camera, with your league's logo, banner and sponsors:
 
 <img src="images/09_what_viewers_see.png" width="640" alt="What viewers see: the scoreboard over the court at 9 to 5">
 
-**Step 6.** Tap the **play** button on the clock to start it, and again to stop it. When the period is over, tap **END Q1**.
+### A wrong tap? Fix the team's numbers
 
-<img src="images/06_clock_and_end_the_period.png" width="640" alt="The clock and END Q1 ringed">
+**Undo** takes back the last thing you did. For a mistake further back, or to set a number straight in one go:
+
+**Step 6.** Tap the team's name at the top of the pad (it has a pencil beside it).
+
+<img src="images/05a_tap_a_team_to_edit.png" width="640" alt="The team pad with the Aces' name ringed">
+
+**Step 7.** The sheet shows the team's **Score**, its **Fouls** in this period and its **Timeouts**. Tap **-** or **+**, or type the right number, then tap **Save**. Here the Aces' free throw (+1) was really a basket, so their score goes from 5 to 6.
+
+<img src="images/05b_edit_a_team.png" width="280" alt="Edit Aces: the score raised to 6, and Save ringed">
+
+The scoreboard on the stream changes as soon as you save. Nothing is erased: the fix is kept in the game's log, like an Undo.
+
+### The clock is optional
+
+You don't have to run the clock. The stream shows no clock until you start it.
+
+**Step 8.** Tap the **play** button on the clock to start it, and again to stop it. Tap the **time** to set it, as on the scorer's console. Started it by mistake? Tap the **clock-off** button beside it (a timer with a line through it).
+
+<img src="images/06a_take_the_clock_off.png" width="640" alt="The clock and the clock-off button ringed">
+
+**Step 9.** Tapping the time opens **Game clock**. Move the time by a minute, ten seconds or a second (or put it back to the period's start) and tap **Set the clock**. Or tap **Take the clock off the stream** (with the phone sideways, scroll down a little to reach it). The clock stops, and the stream shows no clock until you start it again.
+
+<img src="images/06b_clock_sheet.png" width="280" alt="Game clock: Set the clock and Take the clock off the stream ringed">
+
+**Step 10.** When the period is over, tap **END Q1**. Here the clock has been taken off, so the stream shows only **1ST**.
+
+<img src="images/06_clock_and_end_the_period.png" width="640" alt="The clock off the stream, with the clock's play button and END Q1 ringed">
 
 **Undo** takes back the last thing you did, a period's end included, until the next period starts.
 
@@ -92,11 +118,11 @@ Viewers see the score, the period and the clock over the camera, with your leagu
 
 ## 4. Between periods and the end of the game
 
-**Step 7.** Between periods the keys rest. Tap **START Q2** when play starts again. Tapped **END Q1** too soon? Tap **Undo**.
+**Step 11.** Between periods the keys rest. Tap **START Q2** when play starts again. Tapped **END Q1** too soon? Tap **Undo**.
 
 <img src="images/07_between_periods.png" width="640" alt="Between periods: START Q2 and Undo ringed">
 
-**Step 8.** When the last period ends with one team ahead, the pad shows **STATS** and says **Game over?** If the score is level, tap **START OT1** instead to play overtime.
+**Step 12.** When the last period ends with one team ahead, the pad shows **STATS** and says **Game over?** If the score is level, tap **START OT1** instead to play overtime.
 
 <img src="images/08_game_over.png" width="640" alt="The end of the fourth quarter: STATS and Game over? ringed">
 
@@ -106,24 +132,24 @@ Until the result is handed in, viewers see a break after the last period, as aft
 
 ## 5. After the game: the players' stats are optional
 
-**Step 9.** Tap **Back**, below the pad, to return to the game's page. It now has **Open the stream to score** to go back to the camera, and **Enter the players' stats**. The note says it plainly: the stats are optional.
+**Step 13.** Tap **Back**, below the pad, to return to the game's page. It now has **Open the stream to score** to go back to the camera, and **Enter the players' stats**. The note says it plainly: the stats are optional.
 
 <img src="images/10_game_page_stats_optional.png" width="280" alt="The game's page: Enter the players' stats and the note that the stats are optional">
 
 You can hand the result in now, without any stats: see [part 6](#6-hand-in-the-result). To add some first:
 
-**Step 10.** Tap **Enter the players' stats** (or **STATS** on the pad). Each team's players are listed with six boxes: **PTS**, **REB**, **AST**, **STL**, **BLK** and **PF**.
+**Step 14.** Tap **Enter the players' stats** (or **STATS** on the pad). Each team's players are listed with six boxes: **PTS**, **REB**, **AST**, **STL**, **BLK** and **PF**.
 
 <img src="images/12_players_stats_page.png" width="280" alt="The players' stats page">
 
-**Step 11.** Type the numbers for whoever you like. Typing a number ticks the player as having played; you can also tick a player who played without a stat. Above each team, **Players' points: 16 of 19** shows how many of the team's points have been given to its players.
+**Step 15.** Type the numbers for whoever you like. Typing a number ticks the player as having played; you can also tick a player who played without a stat. Above each team, **Players' points: 16 of 19** shows how many of the team's points have been given to its players.
 
 - Points nobody is given stay the team's. That's fine.
 - A team's players can't have more points than the team scored.
 
 <img src="images/13_entering_stats.png" width="280" alt="Two players' stats typed in, with Players' points: 16 of 19 ringed">
 
-**Step 12.** Tap **Save the players' stats** at the foot of the page. You can come back and change them until the result is handed in.
+**Step 16.** Tap **Save the players' stats** at the foot of the page. You can come back and change them until the result is handed in.
 
 <img src="images/14_save_the_stats.png" width="280" alt="Save the players' stats ringed">
 
@@ -131,7 +157,7 @@ You can hand the result in now, without any stats: see [part 6](#6-hand-in-the-r
 
 ## 6. Hand in the result
 
-**Step 13.** On the game's page, under **Result**, tap **Submit result**.
+**Step 17.** On the game's page, under **Result**, tap **Submit result**.
 
 - **With no stats entered**, the sheet says none are needed: the result counts for the standings without them. Tap **Submit result**.
 
@@ -147,7 +173,7 @@ A scorer's result waits for the commissioner or the league's owner to confirm it
 
 ## 7. The commissioner confirms
 
-**Step 14.** The commissioner opens the game and taps **Confirm result**. In a game scored by team, the Best and Notable Player of the Game are optional here too.
+**Step 18.** The commissioner opens the game and taps **Confirm result**. In a game scored by team, the Best and Notable Player of the Game are optional here too.
 
 <img src="images/17_confirm_result.png" width="280" alt="Confirm result">
 
@@ -159,7 +185,9 @@ A scorer's result waits for the commissioner or the league's owner to confirm it
 
 | What you see | What to do |
 |---|---|
-| There is no **Stream and score by team** on the game's page | It is offered before tip-off only, to whoever may score the game, in a season whose plan includes live streaming, on an Android phone. Update LigaPass from Google Play to 1.0.0 (24) or newer. |
+| There is no **Stream and score by team** on the game's page | It is offered before tip-off only, to whoever may score the game, in a season whose plan includes live streaming, on an Android phone. Update LigaPass from Google Play to 1.0.0 (24) or newer. A game already started by team shows **Open the stream to score** instead; a game started on the scorer's console stays on the console. |
+| A wrong score, foul or timeout, and **Undo** would take back more than that | Tap the team's name on the pad, put the number right, and tap **Save**. Update LigaPass to 1.0.0 (25) if the name has no pencil. |
+| The clock was started by mistake and shows on the stream | Tap the **clock-off** button beside the clock, or tap the time and **Take the clock off the stream**. Update LigaPass to 1.0.0 (25) if neither is there. |
 | The keys are grey | The period has ended. Tap **START** and the next period, or **Undo** if it ended too soon. |
 | **A period is still running: end it on the stream before saving.** | Go back to the stream (**Open the stream to score**) and tap **END** for the period, then save the stats. |
 | **… players have 21 points, more than the 19 the team scored.** | Lower someone's **PTS** so the team's players have the team's score or less. |
@@ -170,5 +198,7 @@ A scorer's result waits for the commissioner or the league's owner to confirm it
 ## Good to know
 
 - **Each game is decided at the start.** One game can be scored by team and the next on the console. A game started by team stays scored by team.
+- **The clock never has to run.** The stream shows it only once it is started in a period, and only if the league's stream layout has **Game clock** turned on (the league's **Live stream** page). A clock taken off the stream stays off, even when you set its time, until you start it again.
+- **Fixes are kept, never erased.** Each change from the team's sheet is written into the game's log as a correction, the same way Undo is.
 - **Stats entered after the game count in each player's totals and averages.** Points entered this way are not in shooting percentages, because no shots were recorded.
 - **The phone needs no second person.** To stream from one phone while a scorer scores every play on another, see [One phone scores, another streams](../camera-phone/README.md).
