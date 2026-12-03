@@ -165,9 +165,11 @@ When a scorer streams a game from the court, LigaPass draws the scoreboard and y
 
 <img src="images/22_scoreboard_top_left.png" width="280" alt="The preview with the scoreboard at the top left and the sponsor in a corner">
 
+From 1.0.0 (24), on a plan with Signature design (Pro), the **Signature design** card just below the preview gives your organization a scoreboard of its own: your colours, typeface and shape, with your own pictures dragged into place. See [Your own scoreboard: signature designs](../signature-design/README.md).
+
 The same page also takes your league's own **logo**, **banner** and **break picture**, a **dark or light scoreboard**, and how long the stream's countdowns run at timeouts and between periods. See [One phone scores, another streams](../camera-phone/README.md#1-before-the-game-your-leagues-look).
 
-To go live from a game, see [Try live streaming in the LigaPass demo](../live-stream-demo/README.md), [Go live with no stream key](../go-live-connect/README.md) (Facebook or YouTube, including Pages a business portfolio owns), or [One phone scores, another streams](../camera-phone/README.md).
+To go live from a game, see [Try live streaming in the LigaPass demo](../live-stream-demo/README.md), [Go live with no stream key](../go-live-connect/README.md) (Facebook or YouTube, including Pages a business portfolio owns), [One phone scores, another streams](../camera-phone/README.md), or, with one phone that streams and keeps the score by team, [Stream and score on one phone](../score-by-team/README.md).
 
 ---
 

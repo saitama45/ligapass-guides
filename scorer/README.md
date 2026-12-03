@@ -277,6 +277,8 @@ Each list has the team's players who played, best first, with their points, rebo
 
 On an Android phone, and on a league plan that includes it, the scorer can stream the game to Facebook or YouTube from the console's camera button (**Go live**) and keep scoring while it streams. The scoreboard is drawn over the picture. See [Try live streaming in the LigaPass demo](../live-stream-demo/README.md), or, on version 1.0.0 (20) or newer, [Go live with no stream key](../go-live-connect/README.md): connect Facebook or YouTube once and go live with one tap. To stream from a second phone on a tripod while you score, see [One phone scores, another streams](../camera-phone/README.md): the console's **Camera phone** button shows the code that phone scans, and lets you call a break or take the scoreboard off the stream from the table. In the demo, one phone plays both: tap **Camera phone**, then **Use this phone as the camera**.
 
+**On your own with one phone?** From 1.0.0 (24), a game can be scored by team on the phone that streams it: tap **Stream and score by team** on the game's page instead of checking the players in. The camera screen then has big **+1**, **+2** and **+3** buttons for each team, fouls, timeouts and the clock, and the players' stats are optional, entered after the game or not at all. See [Stream and score on one phone](../score-by-team/README.md).
+
 ---
 
 ## If something goes wrong

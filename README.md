@@ -2,9 +2,9 @@
 
 Step-by-step guides with pictures for **LigaPass**, the Android app for running basketball leagues.
 
-Every guide uses the app's built-in **demo**: a made-up league you can open on your phone without an account, as any of its people. It has the newest features too, from sponsors and the league's books to the camera phone, where one phone plays both. In the pictures, a **yellow ring** marks what to tap next.
+Every guide uses the app's built-in **demo**: a made-up league you can open on your phone without an account, as any of its people. It has the newest features too, from sponsors and the league's books to the camera phone, where one phone plays both, scoring by team on the stream phone, and signature designs. In the pictures, a **yellow ring** marks what to tap next.
 
-The pictures were drawn from **LigaPass 1.0.0 (23)**.
+The pictures were drawn from **LigaPass 1.0.0 (23)**, and those of the two newest guides from **1.0.0 (24)**.
 
 ## Start here
 
@@ -26,6 +26,8 @@ The pictures were drawn from **LigaPass 1.0.0 (23)**.
 
 | Guide | What it covers |
 |---|---|
+| [Stream and score on one phone](score-by-team/README.md) | **New in 1.0.0 (24).** One phone on a tripod streams the game and keeps the score with big team buttons: points, fouls, timeouts, the period and the clock, with no players to pick. The players' stats are optional: enter them after the game, or hand in the result without them. |
+| [Your own scoreboard: signature designs](signature-design/README.md) | **New in 1.0.0 (24).** Your organization's own look for its streams: the scoreboard's colours, typeface and shape, and your own pictures dragged and resized into place. Only your organization can use it. On a plan with Signature design (Pro). |
 | [Go live with no stream key](go-live-connect/README.md) | **New in 1.0.0 (20).** Connect Facebook or YouTube once, then go live on your Page or channel with one tap: no stream key, no Live Producer. Pages owned by a business portfolio need 1.0.0 (22). Until Facebook and Google finish approving LigaPass, only invited testers can connect. |
 | [One phone scores, another streams](camera-phone/README.md) | **New in 1.0.0 (19).** A camera phone on a tripod streams while the scorer scores at the table: pair them with a code, call breaks from the table, and show your league's logo, banner and break picture, with countdowns at timeouts and between periods. In the demo, one phone plays both. |
 | [Live streaming](live-stream-demo/README.md) | Stream a game to Facebook (or YouTube) from the scorer's console with a stream key, with the scoreboard drawn over the camera. |
