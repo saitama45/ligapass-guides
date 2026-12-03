@@ -2,7 +2,7 @@
 
 Split a season's teams into **brackets**, such as Bracket A and Bracket B, or East and West, with up to 8 brackets. Each bracket has **its own table** in the standings. At the end of the season each bracket can play **its own semifinals and Final**, and the **bracket champions then play for the title**. The bracket champions are honored on their players' profiles.
 
-It works in **LigaPass 1.0.0 (27)** and newer, on Android, and on **every plan**, Essential included. Confirming the season awards, where the bracket champions are honored, needs a plan with **Award races** (Pro).
+It works in **LigaPass 1.0.0 (27)** and newer, on Android, and on **every plan**, Essential included. How each round of the playoffs is won (one game, twice-to-beat, or a best of 3, 5 or 7) and the bracket drawn as squares need **1.0.0 (28)**. Confirming the season awards, where the bracket champions are honored, needs a plan with **Award races** (Pro).
 
 In the pictures, a **yellow ring** marks what to tap next.
 
@@ -106,7 +106,7 @@ When the regular season is over, make the playoffs.
 
 <img src="images/11_knockout_choice.png" width="280" alt="Knockout: Each bracket's own playoff ringed">
 
-**Step 11.** Choose how many teams each bracket sends: **Top 2** (just the bracket's Final), **Top 4** (semifinals, then the Final) or **Every team**. Each bracket is seeded from its own table. The games are listed below the choice. Tap **Create games**.
+**Step 11.** Choose how many teams each bracket sends: **Top 2** (just the bracket's Final), **Top 3**, **Top 4** and so on, or **Every team**. Each bracket is seeded from its own table. The games are listed below the choice. Under **How each round is won**, choose **One game**, **Twice-to-beat**, or a **Best of 3, 5 or 7** for each round; the brackets' rounds of the same name are played the same way. Tap **Create games**.
 
 <img src="images/12_bracket_playoffs_top_2.png" width="280" alt="Each bracket's playoff with Top 2: East Final Aces v Comets, West Final Dragons v Falcons">
 
@@ -114,7 +114,7 @@ When a bracket has an odd number of teams, its best teams get a **bye** to the n
 
 <img src="images/13_bracket_playoffs_every_team.png" width="280" alt="Each bracket's playoff with Every team: byes for the Aces and the Dragons">
 
-**Step 12.** The brackets' games are on the schedule. Above them, **The championship** card waits for every bracket's Final to be decided.
+**Step 12.** The brackets' games are on the schedule. Above them, **The championship** card waits for every bracket's Final to be decided, and the **Playoff bracket** card opens the bracket: each matchup a square, joined by lines to the next. See the [Playoffs](../playoffs/README.md) guide for the bracket and how a series is played.
 
 <img src="images/14_championship_waits.png" width="280" alt="The championship card: the games for the title are drawn up once every bracket has its champion">
 
@@ -130,7 +130,7 @@ The brackets' games are scored and confirmed like any other game.
 
 <img src="images/16_draw_the_championship.png" width="280" alt="Draw the championship ringed">
 
-**Step 14.** The bracket champions are seeded by their record over the whole season. With two brackets, their champions meet in the **Final**. With three, the best champion waits in the Final while the other two play a semifinal. With four, there are two semifinals, and you can add a third-place game. Tap **Create games**.
+**Step 14.** The bracket champions are seeded by their record over the whole season. With two brackets, their champions meet in the **Final**. With three, the best champion waits in the Final while the other two play a semifinal. With four, there are two semifinals, and you can add a third-place game. Choose how each round is won, as in step 11, and tap **Create games**.
 
 <img src="images/17_championship_games.png" width="280" alt="Championship, 1 game: Final, Aces v Dragons, with Create games ringed">
 

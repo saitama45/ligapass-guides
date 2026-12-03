@@ -4,7 +4,7 @@ Give your league's streams a look of their own: the scoreboard in your colours, 
 
 A design belongs to your **organization**. Only your organization's leagues can use it. Nobody in another organization can see it or use it.
 
-It works in **LigaPass 1.0.0 (24)** and newer, on Android, in a season whose plan includes **Signature design** (Pro).
+It works in **LigaPass 1.0.0 (24)** and newer, on Android. From **1.0.0 (28)** it is on **every plan**: the **New design** button is always there, and every stream wears the design its league chose. Before 1.0.0 (28) it needed a plan with Signature design (Pro).
 
 In the pictures, a **yellow ring** marks what to tap next.
 
@@ -24,7 +24,6 @@ In the pictures, a **yellow ring** marks what to tap next.
 
 - **An Android phone with LigaPass 1.0.0 (24) or newer**, from Google Play.
 - **You own the organization**, or run one of its leagues as its commissioner.
-- **A season whose plan includes Signature design.** In a season without it, streams keep the app's own look.
 - **Your pictures on the phone**: PNG, JPEG, GIF or WebP. A PNG keeps its see-through parts, so a badge or ribbon sits on the picture without a box around it.
 
 > **Try it in the demo.** On the sign-in screen tap **Try the demo — no account needed**, then **Start the demo**, and choose **LEAGUE OWNER**. The demo's seasons have every feature. The pictures were drawn from the demo's made-up Sunrise League; the ribbon and the badge are made up too.
@@ -123,7 +122,7 @@ Your league's logo, banner, break picture and sponsors still show as before. See
 ## Good to know
 
 - **A design is your organization's alone.** Its pictures are stored with it, and nobody in another organization can see or use them.
-- **The season's plan decides.** A league can have a design chosen, but a stream wears it only in a season whose plan includes Signature design. Otherwise the stream keeps the app's own look.
+- **On every plan from 1.0.0 (28).** Whatever plan the season is on, a stream wears the design its league chose. Phones still on an older version keep the app's own look in a season without Signature design, so ask everyone who streams to update.
 - **Taking a picture off** removes it from that design only.
 - **Use pictures with see-through backgrounds** (PNG) for badges and ribbons, so they don't cover the game with a box.
 - **Keep the middle clear.** Viewers want to see the game: corners and the top edge are the best places for pictures.

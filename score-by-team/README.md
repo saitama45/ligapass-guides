@@ -4,7 +4,7 @@ One person, one phone: put the phone on a tripod, stream the game, and keep the 
 
 The **players' stats are optional**. Enter them after the game, as many or as few as you like, or hand in the result without them. The result counts for the standings either way.
 
-It works in **LigaPass 1.0.0 (24)** and newer, on Android. Fixing a team's score, fouls or timeouts, and taking the clock off the stream, need **1.0.0 (25)**.
+It works in **LigaPass 1.0.0 (24)** and newer, on Android. Fixing a team's score, fouls or timeouts, and taking the clock off the stream, need **1.0.0 (25)**. Switching a game that has already started on the scorer's console needs **1.0.0 (28)**.
 
 In the pictures, a **yellow ring** marks what to tap next.
 
@@ -58,6 +58,8 @@ Every game of the season can still be scored on the console. Without this switch
 **Step 3.** The app asks **Score this game by team?** Tap **Start**. This game is then scored on this phone, by team. It can't be moved to the scorer's console afterwards.
 
 <img src="images/03_score_by_team_confirm.png" width="280" alt="Score this game by team? with Start ringed">
+
+**Already started on the scorer's console, or streamed with Stream this game?** From 1.0.0 (28) the game's page still offers **Stream and score by team**, below **Open scorer console** and **Stream this game**. Tap it, and the app asks **Switch to scoring by team?** Tap **Switch**. The score and everything recorded so far stay, and this phone takes the game over: the scorer's console records nothing more in it. The players' stats recorded on the console are kept, and filled in for you when you enter the players' stats after the game. A game switched to scoring by team can't be switched back.
 
 **Step 4.** Turn the phone sideways. The camera fills the left of the screen with the scoreboard drawn over it. On the right, at the top, is the **team pad**:
 
@@ -185,9 +187,10 @@ A scorer's result waits for the commissioner or the league's owner to confirm it
 
 | What you see | What to do |
 |---|---|
-| There is no **Stream and score by team** on the game's page | It is offered before tip-off only, to whoever may score the game, in a season whose plan includes live streaming, on an Android phone. Update LigaPass from Google Play to 1.0.0 (24) or newer. A game already started by team shows **Open the stream to score** instead; a game started on the scorer's console stays on the console. |
+| There is no **Stream and score by team** on the game's page | It is offered to whoever may score the game, in a season whose plan includes live streaming, on an Android phone. Update LigaPass from Google Play to 1.0.0 (24) or newer, or to 1.0.0 (28) for a game already started on the scorer's console. A game already started by team shows **Open the stream to score** instead. |
 | A wrong score, foul or timeout, and **Undo** would take back more than that | Tap the team's name on the pad, put the number right, and tap **Save**. Update LigaPass to 1.0.0 (25) if the name has no pencil. |
 | The clock was started by mistake and shows on the stream | Tap the **clock-off** button beside the clock, or tap the time and **Take the clock off the stream**. Update LigaPass to 1.0.0 (25) if neither is there. |
+| The scorer's console says the game is scored by team | The game was switched to scoring by team on another phone. Keep the score there, on the team pad. |
 | The keys are grey | The period has ended. Tap **START** and the next period, or **Undo** if it ended too soon. |
 | **A period is still running: end it on the stream before saving.** | Go back to the stream (**Open the stream to score**) and tap **END** for the period, then save the stats. |
 | **… players have 21 points, more than the 19 the team scored.** | Lower someone's **PTS** so the team's players have the team's score or less. |
@@ -197,7 +200,7 @@ A scorer's result waits for the commissioner or the league's owner to confirm it
 
 ## Good to know
 
-- **Each game is decided at the start.** One game can be scored by team and the next on the console. A game started by team stays scored by team.
+- **Each game is decided at the start, or switched later.** One game can be scored by team and the next on the console. A game started on the console can be switched to scoring by team while it is on (1.0.0 (28)), never the other way. A game scored by team stays scored by team.
 - **The clock never has to run.** The stream shows it only once it is started in a period, and only if the league's stream layout has **Game clock** turned on (the league's **Live stream** page). A clock taken off the stream stays off, even when you set its time, until you start it again.
 - **Fixes are kept, never erased.** Each change from the team's sheet is written into the game's log as a correction, the same way Undo is.
 - **Stats entered after the game count in each player's totals and averages.** Points entered this way are not in shooting percentages, because no shots were recorded.

@@ -128,7 +128,7 @@ Open LigaPass. On the sign-in screen, tap **Try the demo — no account needed**
 
 **Step 15.** Tap the **Schedule** tab, then **Add game**.
 
-- **Round robin** proposes a whole round-robin schedule from the approved teams, and **Knockout** a bracket. Nothing is created until you accept the proposal.
+- **Round robin** proposes a whole round-robin schedule from the approved teams, and **Knockout** sets up the playoffs: who goes, how each round is won, and the bracket drawn as you choose. Nothing is created until you accept the proposal. See the [Playoffs](../playoffs/README.md) guide.
 - **Venues** (top right of the card) is where you add and edit the places you play.
 - Under the card, **All games**, **Upcoming** and **Completed** filter the list, and the calendar button shows the games on a month calendar.
 
