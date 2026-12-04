@@ -295,7 +295,7 @@ On an Android phone, and on a league plan that includes it, the scorer can strea
 | **Start game** is grey on **Starting five** | Each team needs five starters ticked (or all its players, if it has fewer). The line above the button says which team is short. |
 | A player is missing from check-in | Only approved players are listed. Ask the commissioner to approve them. |
 | The game's page says **This game is assigned to another scorer.** | Only the scorer assigned to the game can check in and score it. Ask the commissioner. |
-| The app says **The score is level at …** when you tap **Submit result** | A result needs a winner. Go back to the console and play overtime (**Start OT1**). If the game can't be finished, the commissioner can abandon it. |
+| The app says **The score is level at …** when you tap **Submit result** | A result needs a winner. Go back to the console and play overtime (**Start OT1**). If the game can't be finished, the commissioner can abandon it. It can be resumed later, given to one team as a forfeit, or canceled. |
 | **End the period before submitting the result.** | Go back to the console and tap **End Q4** (or **End OT1**), then submit. |
 | The clock is wrong | Tap the time on the clock and set it ([step 14](#5-run-the-game-clock)). |
 | The clock was started by mistake and shows on the stream | Tap the time on the clock and **Take the clock off the stream** ([step 14](#5-run-the-game-clock)). It needs 1.0.0 (25). |

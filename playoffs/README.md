@@ -29,8 +29,9 @@ In the pictures, a **yellow ring** marks what to tap next.
 10. [The bracket](#9-the-bracket)
 11. [Playing a series](#10-playing-a-series)
 12. [The champion](#11-the-champion)
-13. [If something goes wrong](#if-something-goes-wrong)
-14. [Good to know](#good-to-know)
+13. [A playoff game that can't be finished](#12-a-playoff-game-that-cant-be-finished)
+14. [If something goes wrong](#if-something-goes-wrong)
+15. [Good to know](#good-to-know)
 
 ---
 
@@ -214,9 +215,40 @@ Whoever runs the league then confirms the season's awards on the **Leaders** tab
 
 ---
 
+## 12. A playoff game that can't be finished
+
+When a game is stopped part-way (the lights went out, or the court had to be closed), the commissioner **abandons** it. Its score so far is kept, and it can carry on later: set a new time and it **resumes** from that score in the next period.
+
+An abandoned game still belongs to the bracket. While it does, **Knockout** won't draw up new playoffs:
+
+<img src="images/23_bracket_already_made.png" width="280" alt="This division already has a knockout bracket. Cancel its games to draw up a new one.">
+
+If the game won't be finished, and you want to draw up the playoffs again, **cancel** it. This needs **LigaPass 1.0.0 (29)** or newer.
+
+**Step 13.** On the **Schedule** tab, tap the abandoned game.
+
+<img src="images/24_open_the_stopped_game.png" width="280" alt="The Final, Aces 3 Comets 2, marked Abandoned, ringed">
+
+**Step 14.** Under **SCHEDULE** on the game's page, tap **Cancel game**. (To finish the game another time, tap **Set time and place** or **Reschedule** instead. To give it to one team, tap **Record a forfeit**.)
+
+<img src="images/25_cancel_game.png" width="280" alt="The game's page: under SCHEDULE, Set time and place, Record a forfeit and Cancel game, with Cancel game ringed">
+
+**Step 15.** Say why, then tap **Cancel game**.
+
+<img src="images/26_say_why.png" width="280" alt="Cancel game: the reason Not to be finished, with the Cancel game button ringed">
+
+**Step 16.** The game stays on the schedule, marked **Canceled**, with its score. Once every game of the playoffs is canceled, the **Playoff bracket** card goes away and **Knockout** sets up new playoffs ([step 1](#1-open-the-playoffs-set-up)).
+
+<img src="images/27_knockout_again.png" width="280" alt="The Schedule tab with no Playoff bracket card, and Knockout ringed">
+
+In playoffs with several matchups, cancel each of their games that's still on the schedule. A game that already has a confirmed result can't be canceled, so playoffs with a decided game stay as they are.
+
+---
+
 ## If something goes wrong
 
-- **"This division already has a knockout bracket."** The season's playoff games are already made. To draw the playoff again, cancel its games first. Canceled games stay on the schedule, marked as canceled.
+- **"This division already has a knockout bracket."** The season's playoff games are already made. To draw the playoff again, cancel its games first, including any game that was **abandoned** ([part 12](#12-a-playoff-game-that-cant-be-finished); an abandoned game can be canceled from 1.0.0 (29)). Canceled games stay on the schedule, marked as canceled.
+- **No Cancel game button on an abandoned game.** Update LigaPass to 1.0.0 (29) or newer. You also need to keep the season's schedule: the league's owner or one of its commissioners.
 - **Create games is greyed out, with a red line above it.** The set-up doesn't fit the standings: more teams than the table has, or a play-in without four places and two more teams than places. Change the number of teams or switch the play-in off.
 - **The next game of a series hasn't appeared.** It's made when the earlier game's result is **confirmed**. A result that has been handed in but not confirmed doesn't count yet.
 - **A result was wrong.** Reopen the game for correction and confirm it again. The bracket follows: a team sent on by mistake is put back, and a game no longer needed is canceled.

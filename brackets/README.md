@@ -171,7 +171,7 @@ The **Season** tab's **Season wrap** shows them too.
 - **"The bracket "…" needs at least two approved teams for a playoff."** That bracket has only one team. Move another team into it, or move its team to another bracket: a bracket with no teams is left out of the playoffs.
 - **"Games have been made in these brackets, so they stay as they are."** Teams can't be moved and brackets can't be added once games are made within the brackets. Cancel those games first if the brackets really must change.
 - **"This division already has round-robin games."** The round robin is made once a season. The standings are still split by bracket.
-- **"This division already has a knockout bracket."** The playoffs are already made. Cancel their games to make them again.
+- **"This division already has a knockout bracket."** The playoffs are already made. Cancel their games to make them again, including any game that was **abandoned**: an abandoned game can be canceled from 1.0.0 (29) ([Playoffs, part 12](../playoffs/README.md#12-a-playoff-game-that-cant-be-finished)).
 - **No "Draw the championship" button.** Every bracket's own Final has to be decided first.
 - **No "Confirm season awards" button.** The awards are confirmed once the championship Final is decided, on a plan with Award races (Pro).
 

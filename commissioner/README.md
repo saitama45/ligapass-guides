@@ -165,6 +165,7 @@ Then tap **Add game**. If the game clashes with another (for example a team play
 - **Reschedule** changes the date, the tip-off time, the venue or the court.
 - **Postpone** takes the game off its date until it gets a new one. It asks for a reason.
 - **Record a forfeit** and **Cancel game** are there too. A forfeit can also fine the team that defaulted ([Suspensions, bans and fines](../discipline/README.md)).
+- A game you **abandoned** (stopped part-way) gets a new time with **Reschedule** (or **Set time and place**) and resumes from its score. Or record a forfeit. From 1.0.0 (29) you can also cancel it, if it won't be finished. Cancel an abandoned playoff game before drawing up the playoffs again ([Playoffs, part 12](../playoffs/README.md#12-a-playoff-game-that-cant-be-finished)).
 
 Above **SCHEDULE**, a **Discipline** section has **Suspend or fine** and **Fine a team**.
 
