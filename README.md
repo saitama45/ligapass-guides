@@ -2,9 +2,9 @@
 
 Step-by-step guides with pictures for **LigaPass**, the Android app for running basketball leagues.
 
-Every guide uses the app's built-in **demo**: a made-up league you can open on your phone without an account, as any of its people. It has the newest features too, from sponsors and the league's books to the camera phone, where one phone plays both, scoring by team on the stream phone, signature designs, brackets and playoffs. In the pictures, a **yellow ring** marks what to tap next.
+Every guide uses the app's built-in **demo**: a made-up league you can open on your phone without an account, as any of its people. It has the newest features too, from sponsors and the league's books to the camera phone, where one phone plays both, scoring by team on the stream phone, signature designs, brackets, playoffs and team colours. In the pictures, a **yellow ring** marks what to tap next.
 
-The pictures were drawn from **LigaPass 1.0.0 (23)**, those of *Your own scoreboard: signature designs* from **1.0.0 (24)**, those of *Stream and score on one phone* from **1.0.0 (27)**, and those of *Brackets* and *Playoffs* from **1.0.0 (28)**, except *Playoffs*' part 12 (a playoff game that can't be finished), drawn from **1.0.0 (29)**.
+The pictures were drawn from **LigaPass 1.0.0 (23)**, those of *Your own scoreboard: signature designs* from **1.0.0 (24)**, those of *Stream and score on one phone* from **1.0.0 (27)**, and those of *Brackets* and *Playoffs* from **1.0.0 (28)**, except *Playoffs*' part 12 (a playoff game that can't be finished), drawn from **1.0.0 (29)**. *Team colours on the stream* was drawn from **1.0.0 (31)**; the stream pictures in the other guides show the scoreboard as it was before it, with a thin stripe of each team's colour.
 
 ## Start here
 
@@ -19,13 +19,14 @@ The pictures were drawn from **LigaPass 1.0.0 (23)**, those of *Your own scorebo
 | [League owner](league-owner/README.md) | The person who owns the organization and its leagues | Buying season credits, giving your staff accounts, starting a season, sponsors and the live-stream look, the league office (fees, attendance, the league's listing, Game of the Week), and insights and sharing. |
 | [Commissioner](commissioner/README.md) | The person who runs a season day to day | Teams and rosters, the schedule, confirming results, standings, stats, the Player of the Week and season awards. |
 | [Scorer](scorer/README.md) | The person who keeps score at the court | A whole game: check-in, the starting five, the scorer console and every kind of play, the clock, substitutions and timeouts, fixing mistakes, and handing in the result. |
-| [Team manager](team-manager/README.md) | A team's manager | Your team's roster, adding players for approval, the team logo, who leads the team, attendance, and your team's games and standings. |
+| [Team manager](team-manager/README.md) | A team's manager | Your team's roster, adding players for approval, the team logo and colour, who leads the team, attendance, and your team's games and standings. |
 | [Player](player/README.md) | A player | Your next game, your schedule across leagues, your stats, game pages and box scores, finding a league and following a team. |
 
 ## Features
 
 | Guide | What it covers |
 |---|---|
+| [Team colours on the stream](team-colours/README.md) | **New in 1.0.0 (31).** Each team's side of the stream's scoreboard is filled with its colour. Give your team a colour of its own on its team page (one of the colours, or any colour's code), kept in every season it plays; a team without one takes the league's home or away colour. On every plan with live streaming. |
 | [Playoffs: the bracket, series and twice-to-beat](playoffs/README.md) | **New in 1.0.0 (28); updated for 1.0.0 (29).** Set up the playoffs your way: how many teams from the standings go, a play-in for the last two places, single or double elimination, a game for third, and how each round is won (one game, twice-to-beat, or a best of 3, 5 or 7), with any one matchup its own. The bracket is drawn as squares joined by lines, and a winner moves on by itself. A playoff game stopped for good can be canceled, so the playoffs can be drawn up again. On every plan. |
 | [Brackets: East and West, each with its own playoff](brackets/README.md) | **New in 1.0.0 (27); updated for 1.0.0 (28).** Split a season's teams into brackets, such as Bracket A and B or East and West, each with its own table in the standings. Each bracket plays its own semifinals and Final, then the bracket champions play for the title, and each bracket's champion is honored on its players' profiles. On every plan. |
 | [Stream and score on one phone](score-by-team/README.md) | **New in 1.0.0 (24); updated for 1.0.0 (25).** One phone on a tripod streams the game and keeps the score with big team buttons: points, fouls, timeouts, the period and, if you want it, the clock, with no players to pick. A wrong tap is fixed by tapping the team, and a clock started by mistake can be taken off the stream. The players' stats are optional: enter them after the game, or hand in the result without them. |

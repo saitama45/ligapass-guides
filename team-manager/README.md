@@ -60,6 +60,7 @@ Open LigaPass, tap **Try the demo — no account needed**, then **Start the demo
 **Step 6.** This is your team's page. At the top right is the team's own standing in the season (**Approved**). Below the name you find:
 
 - **Add logo**: see [part 5](#5-add-your-teams-logo).
+- **Add team colour** (from 1.0.0 (31), where the league's plan includes live streaming): your team's side of the stream's scoreboard. See [Team colours on the stream](../team-colours/README.md).
 - **WHO LEADS THE TEAM**: the manager, the coach and the captain.
 - **Add our games to the calendar**: puts all your team's games in the phone's calendar.
 - **Follow this team**.
@@ -148,6 +149,8 @@ Team logos come with the league's plan. Where they are on, you see **Add logo** 
 
 > The logo must be a PNG, JPEG, GIF or WebP picture. LigaPass makes it small by itself, so a big photo is fine.
 
+From 1.0.0 (31), **Add team colour** just below gives your team its own colour on the live stream's scoreboard. See [Team colours on the stream](../team-colours/README.md).
+
 ---
 
 ## 6. Who leads the team, and attendance
@@ -194,7 +197,7 @@ Team logos come with the league's plan. Where they are on, you see **Add logo** 
 |---|---|
 | Add players to your team and edit them | Approving or rejecting players (the commissioner) |
 | Send drafts in with **Submit for review** | Approving your team into the season |
-| Add or change the team logo | Making the schedule and recording results |
+| Add or change the team logo and the team's colour | Making the schedule and recording results |
 | Choose the captain and the coach | Charging and recording fees |
 | Take attendance | Suspensions, bans and fines (whoever runs the league, see [Suspensions, bans and fines](../discipline/README.md)) |
 | Read every game, box score, the standings and the leaders | |
