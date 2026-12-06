@@ -161,7 +161,7 @@ When a scorer streams a game from the court, LigaPass draws the scoreboard and y
 
 <img src="images/21_preview_at_a_break.png" width="280" alt="The preview at a break, with the new sponsor shown big">
 
-**Step 22.** Below the preview, choose where the **Scoreboard** sits and its size, the title under the scores, team logos, the game clock, fouls and timeouts, whether **Team colours fill each side** (from 1.0.0 (31)), and the home and away colours for a team without a colour of its own. Under **Sponsors on the stream**, choose their corner, their size and how many seconds each one shows. Then scroll down and tap **Save how it looks**. Here the scoreboard was moved to the top left. (This picture was drawn before 1.0.0 (31), with a stripe of each team's colour.)
+**Step 22.** Below the preview, choose where the **Scoreboard** sits and its size, the title under the scores, team logos and, from 1.0.0 (32), their size (see [Exact zoom and bigger logos](../zoom-and-logos/README.md#1-make-the-teams-logos-bigger-or-smaller)), the game clock, fouls and timeouts, whether **Team colours fill each side** (from 1.0.0 (31)), and the home and away colours for a team without a colour of its own. Under **Sponsors on the stream**, choose their corner, their size and how many seconds each one shows. Then scroll down and tap **Save how it looks**. Here the scoreboard was moved to the top left. (This picture was drawn before 1.0.0 (31), with a stripe of each team's colour.)
 
 From 1.0.0 (31) each team can have a colour of its own, chosen on its team page by its manager or by you. See [Team colours on the stream](../team-colours/README.md).
 

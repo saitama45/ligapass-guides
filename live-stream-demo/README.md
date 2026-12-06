@@ -148,7 +148,7 @@ Facebook holds every stream as a private preview until you press its own **Go li
 
 When you record a **timeout** or end a period, viewers see a break card with a countdown on their own: **TIMEOUT** and the team's name (1:00), **END OF Q1** (2:00), or **HALFTIME** (10:00). See [What viewers see](../camera-phone/README.md#5-what-viewers-see).
 
-> On the stream screen you can also **pinch to zoom**, tap **Break** or **Scoreboard** to call a break or take the scoreboard off the picture, and turn on **Save a copy on this phone**. See [More on the camera phone](../camera-phone/README.md#6-more-on-the-camera-phone). How a league's streams look (its logo, banner, break picture and a dark or light scoreboard) is set under the league's **Live stream** page: [Before the game: your league's look](../camera-phone/README.md#1-before-the-game-your-leagues-look).
+> On the stream screen you can also **pinch to zoom** (from 1.0.0 (32), also with a zoom bar and three saved levels: see [Exact zoom and bigger logos](../zoom-and-logos/README.md)), tap **Break** or **Scoreboard** to call a break or take the scoreboard off the picture, and turn on **Save a copy on this phone**. See [More on the camera phone](../camera-phone/README.md#6-more-on-the-camera-phone). How a league's streams look (its logo, banner, break picture and a dark or light scoreboard) is set under the league's **Live stream** page: [Before the game: your league's look](../camera-phone/README.md#1-before-the-game-your-leagues-look).
 
 <img src="images/16_what_viewers_see.png" width="640" alt="The stream as viewers see it: the court with the scoreboard">
 

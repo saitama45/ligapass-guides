@@ -2,9 +2,9 @@
 
 Step-by-step guides with pictures for **LigaPass**, the Android app for running basketball leagues.
 
-Every guide uses the app's built-in **demo**: a made-up league you can open on your phone without an account, as any of its people. It has the newest features too, from sponsors and the league's books to the camera phone, where one phone plays both, scoring by team on the stream phone, signature designs, brackets, playoffs and team colours. In the pictures, a **yellow ring** marks what to tap next.
+Every guide uses the app's built-in **demo**: a made-up league you can open on your phone without an account, as any of its people. It has the newest features too, from sponsors and the league's books to the camera phone, where one phone plays both, scoring by team on the stream phone, signature designs, brackets, playoffs, team colours and zoom levels. In the pictures, a **yellow ring** marks what to tap next.
 
-The pictures were drawn from **LigaPass 1.0.0 (23)**, those of *Your own scoreboard: signature designs* from **1.0.0 (24)**, those of *Stream and score on one phone* from **1.0.0 (27)**, and those of *Brackets* and *Playoffs* from **1.0.0 (28)**, except *Playoffs*' part 12 (a playoff game that can't be finished), drawn from **1.0.0 (29)**. *Team colours on the stream* was drawn from **1.0.0 (31)**; the stream pictures in the other guides show the scoreboard as it was before it, with a thin stripe of each team's colour.
+The pictures were drawn from **LigaPass 1.0.0 (23)**, those of *Your own scoreboard: signature designs* from **1.0.0 (24)**, those of *Stream and score on one phone* from **1.0.0 (27)**, and those of *Brackets* and *Playoffs* from **1.0.0 (28)**, except *Playoffs*' part 12 (a playoff game that can't be finished), drawn from **1.0.0 (29)**. *Team colours on the stream* was drawn from **1.0.0 (31)**, and *Exact zoom and bigger logos* from **1.0.0 (32)**. The stream pictures in the other guides show the scoreboard as it was before 1.0.0 (31), with a thin stripe of each team's colour, and the camera screen before 1.0.0 (32), without the zoom bar.
 
 ## Start here
 
@@ -26,6 +26,7 @@ The pictures were drawn from **LigaPass 1.0.0 (23)**, those of *Your own scorebo
 
 | Guide | What it covers |
 |---|---|
+| [Exact zoom and bigger logos](zoom-and-logos/README.md) | **New in 1.0.0 (32).** Three saved zoom levels beside the camera, each set exactly (with minus and plus, typed, or taken from the camera) and zoomed to with one tap, plus a zoom bar to drag. And the teams' logos on the scoreboard made smaller or bigger with a slider. |
 | [Team colours on the stream](team-colours/README.md) | **New in 1.0.0 (31).** Each team's side of the stream's scoreboard is filled with its colour. Give your team a colour of its own on its team page (one of the colours, or any colour's code), kept in every season it plays; a team without one takes the league's home or away colour. On every plan with live streaming. |
 | [Playoffs: the bracket, series and twice-to-beat](playoffs/README.md) | **New in 1.0.0 (28); updated for 1.0.0 (29).** Set up the playoffs your way: how many teams from the standings go, a play-in for the last two places, single or double elimination, a game for third, and how each round is won (one game, twice-to-beat, or a best of 3, 5 or 7), with any one matchup its own. The bracket is drawn as squares joined by lines, and a winner moves on by itself. A playoff game stopped for good can be canceled, so the playoffs can be drawn up again. On every plan. |
 | [Brackets: East and West, each with its own playoff](brackets/README.md) | **New in 1.0.0 (27); updated for 1.0.0 (28).** Split a season's teams into brackets, such as Bracket A and B or East and West, each with its own table in the standings. Each bracket plays its own semifinals and Final, then the bracket champions play for the title, and each bracket's champion is honored on its players' profiles. On every plan. |

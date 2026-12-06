@@ -134,6 +134,8 @@ You don't need to call a break for **timeouts** or **between periods**. The stre
 
 **Step 10. Zoom.** Pinch on the camera picture to zoom in. The button at the top right shows how far you are zoomed (here **2.0×**); tap it to go back to no zoom. Only the camera's picture zooms. The scoreboard, the logo and the banner stay as they are.
 
+From 1.0.0 (32) a zoom bar and three saved zoom levels sit beside the picture, in place of that button: set each level exactly, then zoom to it with one tap. See [Exact zoom and bigger logos](../zoom-and-logos/README.md#2-zoom-to-the-same-shot-every-time).
+
 <img src="images/12_zoom.png" width="640" alt="The camera zoomed in to 2.0x, with the zoom button ringed">
 
 **Step 11. Switch camera, or call a break.**
