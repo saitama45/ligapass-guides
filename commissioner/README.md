@@ -216,6 +216,7 @@ Then go to Home, tap **Be someone else** and choose **COMMISSIONER** again.
 **Step 24.** The result is official. It counts in the standings and in every player's statistics, and the players of the game are on the page. In the box score, a player who was checked in but never played shows **DNP**.
 
 - If a confirmed result turns out to be wrong, tap **Reopen for correction** and say what was wrong. The game is corrected and confirmed again as the next revision. Earlier revisions are kept.
+- A game scored by team on the stream phone, handed in without the players' stats, also shows **Enter the players' stats**. Saving them confirms the result again, with no reason to give (1.0.0 (33)). See [Stream and score on one phone](../score-by-team/README.md#8-enter-the-stats-after-the-result-is-in).
 
 <img src="images/25_result_confirmed.png" width="280" alt="The confirmed game: Reopen for correction, the players of the game and the box score">
 

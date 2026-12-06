@@ -2,9 +2,9 @@
 
 One person, one phone: put the phone on a tripod, stream the game, and keep the score with big team buttons on the same screen. During the game there are no players to pick, only each team's **points**, **fouls** and **timeouts**, the **period** and, if you want it, the **clock**.
 
-The **players' stats are optional**. Enter them after the game, as many or as few as you like, or hand in the result without them. The result counts for the standings either way.
+The **players' stats are optional**. Enter them after the game, as many or as few as you like, even after the result is confirmed, or hand in the result without them. The result counts for the standings either way.
 
-It works in **LigaPass 1.0.0 (24)** and newer, on Android. Fixing a team's score, fouls or timeouts, and taking the clock off the stream, need **1.0.0 (25)**. Switching a game that has already started on the scorer's console needs **1.0.0 (28)**.
+It works in **LigaPass 1.0.0 (24)** and newer, on Android. Fixing a team's score, fouls or timeouts, and taking the clock off the stream, need **1.0.0 (25)**. Switching a game that has already started on the scorer's console needs **1.0.0 (28)**, and entering the stats after the result is in needs **1.0.0 (33)**.
 
 In the pictures, a **yellow ring** marks what to tap next.
 
@@ -18,8 +18,9 @@ In the pictures, a **yellow ring** marks what to tap next.
 6. [After the game: the players' stats are optional](#5-after-the-game-the-players-stats-are-optional)
 7. [Hand in the result](#6-hand-in-the-result)
 8. [The commissioner confirms](#7-the-commissioner-confirms)
-9. [If something goes wrong](#if-something-goes-wrong)
-10. [Good to know](#good-to-know)
+9. [Enter the stats after the result is in](#8-enter-the-stats-after-the-result-is-in)
+10. [If something goes wrong](#if-something-goes-wrong)
+11. [Good to know](#good-to-know)
 
 ---
 
@@ -31,7 +32,7 @@ In the pictures, a **yellow ring** marks what to tap next.
 - **A tripod or stand** that holds the phone sideways, a charger, and a good connection.
 - **Where the stream goes**: a Facebook Page or YouTube channel you connect, or a stream key. See [Go live with no stream key](../go-live-connect/README.md) or [Live streaming](../live-stream-demo/README.md).
 
-> **Try it in the demo.** On the sign-in screen tap **Try the demo — no account needed**, then **Start the demo**. The pictures were drawn from the demo's made-up Sunrise League. Part 1 is done as **COMMISSIONER**, parts 2 to 6 as **SCORER**, and part 7 as **COMMISSIONER** again. On the demo's Home, **Be someone else** switches between them.
+> **Try it in the demo.** On the sign-in screen tap **Try the demo — no account needed**, then **Start the demo**. The pictures were drawn from the demo's made-up Sunrise League. Part 1 is done as **COMMISSIONER**, parts 2 to 6 as **SCORER**, and parts 7 and 8 as **COMMISSIONER** again. On the demo's Home, **Be someone else** switches between them.
 
 **One phone or two?** Each game is decided at the start. To score every play with the players (points, rebounds, assists and the rest) on the scorer's console, see the [Scorer](../scorer/README.md) guide, and stream from a second phone with [One phone scores, another streams](../camera-phone/README.md). This guide is the one-phone way.
 
@@ -151,7 +152,7 @@ You can hand the result in now, without any stats: see [part 6](#6-hand-in-the-r
 
 <img src="images/13_entering_stats.png" width="280" alt="Two players' stats typed in, with Players' points: 16 of 19 ringed">
 
-**Step 16.** Tap **Save the players' stats** at the foot of the page. You can come back and change them until the result is handed in.
+**Step 16.** Tap **Save the players' stats** at the foot of the page. You can come back and change them until the result is handed in. After that, see [part 8](#8-enter-the-stats-after-the-result-is-in).
 
 <img src="images/14_save_the_stats.png" width="280" alt="Save the players' stats ringed">
 
@@ -179,7 +180,25 @@ A scorer's result waits for the commissioner or the league's owner to confirm it
 
 <img src="images/17_confirm_result.png" width="280" alt="Confirm result">
 
-**Stats wanted later?** The commissioner taps **Reopen for correction** on the game's page and gives a reason. Then enter the players' stats, hand the result in again, and confirm it. Each change is kept as a new revision.
+---
+
+## 8. Enter the stats after the result is in
+
+The players' stats can be entered after the result is handed in or confirmed too, from **LigaPass 1.0.0 (33)**. This is for the commissioner, the league's owner, or anyone else who may confirm results.
+
+**Step 19.** On the game's page, under **Result**, tap **Enter the players' stats**.
+
+<img src="images/18_stats_after_the_result.png" width="280" alt="A confirmed game's page with Enter the players' stats ringed">
+
+**Step 20.** The page says what saving does: the result is confirmed again with the stats, and the score and the players of the game stay as they are. Type the stats in the same way as in step 15, then tap **Save the players' stats**.
+
+<img src="images/19_stats_after_the_result_page.png" width="280" alt="The players' stats page with the note that saving confirms the result again">
+
+**Step 21.** The result is confirmed again as the next revision, with the stats. Each change is kept, so the first result is still in the game's history.
+
+<img src="images/20_confirmed_again.png" width="280" alt="The game's page with RESULT · REVISION 2 ringed">
+
+If the result was only handed in, saving hands it in again with the stats, and it still waits to be confirmed. Nothing changes if any stat is refused, for example more points than the team scored: the result stays as it was.
 
 ---
 
@@ -194,6 +213,7 @@ A scorer's result waits for the commissioner or the league's owner to confirm it
 | The keys are grey | The period has ended. Tap **START** and the next period, or **Undo** if it ended too soon. |
 | **A period is still running: end it on the stream before saving.** | Go back to the stream (**Open the stream to score**) and tap **END** for the period, then save the stats. |
 | **… players have 21 points, more than the 19 the team scored.** | Lower someone's **PTS** so the team's players have the team's score or less. |
+| There is no **Enter the players' stats** on a game whose result is in | Only whoever may confirm results sees it, on a game scored by team. Update LigaPass to 1.0.0 (33). |
 | **The score is level at …** when you hand the result in | A result needs a winner. Go back to the stream (**Open the stream to score**) and tap **START OT1**. |
 
 ---
@@ -203,5 +223,5 @@ A scorer's result waits for the commissioner or the league's owner to confirm it
 - **Each game is decided at the start, or switched later.** One game can be scored by team and the next on the console. A game started on the console can be switched to scoring by team while it is on (1.0.0 (28)), never the other way. A game scored by team stays scored by team.
 - **The clock never has to run.** The stream shows it only once it is started in a period, and only if the league's stream layout has **Game clock** turned on (the league's **Live stream** page). A clock taken off the stream stays off, even when you set its time, until you start it again.
 - **Fixes are kept, never erased.** Each change from the team's sheet is written into the game's log as a correction, the same way Undo is.
-- **Stats entered after the game count in each player's totals and averages.** Points entered this way are not in shooting percentages, because no shots were recorded.
+- **Stats entered after the game, or after the result, count in each player's totals and averages.** Points entered this way are not in shooting percentages, because no shots were recorded.
 - **The phone needs no second person.** To stream from one phone while a scorer scores every play on another, see [One phone scores, another streams](../camera-phone/README.md).

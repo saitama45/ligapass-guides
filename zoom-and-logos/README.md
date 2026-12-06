@@ -1,9 +1,9 @@
 # Exact zoom and bigger logos
 
-Two things for a better-looking stream, from **LigaPass 1.0.0 (32)**:
+Two things for a better-looking stream, from **LigaPass 1.0.0 (32)**, with bigger logos and no circle around them from **1.0.0 (33)**:
 
 - **Zoom levels.** Beside the camera's picture are the zoom, a bar to drag it, and three saved levels. Set each level exactly once, then zoom to it with one tap, to the same shot every time.
-- **Logo size.** Make the teams' logos on the scoreboard smaller or bigger by dragging a slider on the league's **Live stream** page.
+- **Logo size.** The teams' logos on the scoreboard are the logos themselves, with no circle around them. Make them smaller or bigger by dragging a slider on the league's **Live stream** page.
 
 In the pictures, a **yellow ring** marks what to tap next.
 
@@ -24,7 +24,7 @@ In the pictures, a **yellow ring** marks what to tap next.
 - **For the logo size**, you run the league: the organization's owner, or a commissioner on the league's People list.
 - **For the zoom levels**, the phone that streams. Nothing else is needed.
 
-> **Try it in the demo.** On the sign-in screen tap **Try the demo — no account needed**, then **Start the demo**. The pictures were drawn from the demo's made-up Sunrise League. Part 1 is done as **LEAGUE OWNER** and part 2 as **SCORER**. On the demo's Home, **Be someone else** switches between them. The demo has no real camera, so the court in the pictures is drawn.
+> **Try it in the demo.** On the sign-in screen tap **Try the demo — no account needed**, then **Start the demo**. The pictures were drawn from the demo's made-up Sunrise League. Part 1 is done as **LEAGUE OWNER** and part 2 as **SCORER**. On the demo's Home, **Be someone else** switches between them. The demo has no real camera, so the court in the pictures is drawn. The demo's teams have no logos, so for the pictures the Aces and the Stingers were given made-up ones first, with **Add logo** on each team's page.
 
 ---
 
@@ -34,15 +34,17 @@ In the pictures, a **yellow ring** marks what to tap next.
 
 <img src="images/01_logo_size.png" width="280" alt="The Live stream page with the Logo size slider at 100% ringed">
 
-**Step 2.** Drag the slider to the right to make the logos bigger, or to the left to make them smaller, from **60%** to **150%**. At 150%, each logo is as tall as the scoreboard. The bar under the logos gets wider to make room.
+**Step 2.** Drag the slider to the right to make the logos bigger, or to the left to make them smaller, from **60%** to **150%**. At **100%** each logo is as tall as the scoreboard. Above that it stands out above and below the scoreboard: at 150% it is half as tall again. A wide logo can be up to twice as wide as it is tall, and the scoreboard gets wider to make room.
 
 <img src="images/02_logo_size_150.png" width="280" alt="Logo size at 150%, with the slider ringed">
 
-**Step 3.** Scroll back up: the preview shows the new size. Then scroll down and tap **Save how it looks**. The next stream uses it, on every phone that streams the league's games.
+**Step 3.** Scroll back up: the preview shows the new size. Its made-up teams have no logos, so they show their initials; your teams show their own logos, as in step 8. Then scroll down and tap **Save how it looks**. The next stream uses it, on every phone that streams the league's games.
 
-<img src="images/03_preview_bigger_logos.png" width="280" alt="The preview with the teams' logos as tall as the scoreboard">
+<img src="images/03_preview_bigger_logos.png" width="280" alt="The preview with the teams' logos standing out of the scoreboard">
 
-A team without a logo shows its initials in the circle, at the same size.
+A team without a logo shows its initials on a round badge, at the same size.
+
+> **A logo with a white background shows as a white square**, now that no circle trims its corners. For the best look, give the team a logo with a transparent background (a PNG), on its team page.
 
 ---
 
@@ -77,9 +79,9 @@ A level can't go past the most this camera zooms; the top of the window says how
 
 <img src="images/07_zoomed_to_level_2.png" width="640" alt="The camera zoomed to level 2, 1.80x, with L2 orange and ringed">
 
-**Step 8.** This is what viewers see on Facebook or YouTube. Only the court is zoomed. The scoreboard, the sponsors and the banner are drawn by LigaPass, so they keep their size.
+**Step 8.** This is what viewers see on Facebook or YouTube, with the logos at 150%: the Stingers' wide logo fills its side, and the Aces' shield stands out above and below the scoreboard. Only the court is zoomed. The scoreboard, the sponsors and the banner are drawn by LigaPass, so they keep their size.
 
-<img src="images/08_what_viewers_see.png" width="640" alt="The stream's picture: the court zoomed in, the scoreboard at its usual size">
+<img src="images/08_what_viewers_see.png" width="640" alt="The stream's picture: the court zoomed in, the scoreboard at its usual size, with the Stingers' wide logo and the Aces' shield standing out of it">
 
 ---
 
@@ -102,6 +104,8 @@ A level can't go past the most this camera zooms; the top of the window says how
 | **−** is greyed out | The level is **1.00**, as wide as the camera goes. |
 | There is no **Logo size** slider | **Team logos** is off. Turn it on just above. |
 | The logos went back to 100% | Someone saved the **Live stream** page on a phone with a version older than 1.0.0 (32). Update that phone, then set the size again. |
+| The logos are in circles on the stream | The phone that streams has a version older than 1.0.0 (33). Update it from Google Play. |
+| A logo is a white square | The logo has a white background. Change the team's logo to one with a transparent background. |
 | The logos are still the usual size on the stream | The phone that streams has a version older than 1.0.0 (32), or **Save how it looks** wasn't tapped. |
 
 ---
