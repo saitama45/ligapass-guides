@@ -214,6 +214,7 @@ If the result was only handed in, saving hands it in again with the stats, and i
 | **A period is still running: end it on the stream before saving.** | Go back to the stream (**Open the stream to score**) and tap **END** for the period, then save the stats. |
 | **… players have 21 points, more than the 19 the team scored.** | Lower someone's **PTS** so the team's players have the team's score or less. |
 | There is no **Enter the players' stats** on a game whose result is in | Only whoever may confirm results sees it, on a game scored by team. Update LigaPass to 1.0.0 (33). |
+| The players' stats page lists nobody, or not every player, for a team | Only **approved** players can be given stats. A change to the season's rules can send approved players back for review. From 1.0.0 (34) the page says how many are not approved: tap **Open the team's page**, then **Approve** with the number of players, and tap the back arrow to return to the stats. On an older version, open the team's page and approve each player. A team with no players on its roster needs them added first. |
 | **The score is level at …** when you hand the result in | A result needs a winner. Go back to the stream (**Open the stream to score**) and tap **START OT1**. |
 
 ---
