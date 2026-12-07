@@ -225,4 +225,5 @@ If the result was only handed in, saving hands it in again with the stats, and i
 - **The clock never has to run.** The stream shows it only once it is started in a period, and only if the league's stream layout has **Game clock** turned on (the league's **Live stream** page). A clock taken off the stream stays off, even when you set its time, until you start it again.
 - **Fixes are kept, never erased.** Each change from the team's sheet is written into the game's log as a correction, the same way Undo is.
 - **Stats entered after the game, or after the result, count in each player's totals and averages.** Points entered this way are not in shooting percentages, because no shots were recorded.
+- **The players' stats after every game, step by step** — including what to do when a team lists nobody because its players are not approved yet — are in [Enter the players' stats after every game](../players-stats/README.md).
 - **The phone needs no second person.** To stream from one phone while a scorer scores every play on another, see [One phone scores, another streams](../camera-phone/README.md).
